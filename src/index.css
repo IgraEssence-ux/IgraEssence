@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Syne:wght@700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Syne", "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  /* Frosted Glass Theme Colors - Swapping Gold for Accent Orange (#FF5C00) */
+  --color-gold-50: #fff7ed;
+  --color-gold-100: #ffedd5;
+  --color-gold-200: #fed7aa;
+  --color-gold-300: #fdba74;
+  --color-gold-400: #f97316;
+  --color-gold-500: #ff5c00; /* Primary Accent */
+  --color-gold-600: #ea580c;
+  --color-gold-700: #c2410c;
+  --color-gold-800: #9a3412;
+  --color-gold-900: #7c2d12;
+  --color-gold-950: #431407;
+  
+  /* Overriding deep background neutrals to match #050507 and #0c0c12 */
+  --color-neutral-950: #050507;
+  --color-neutral-900: #0c0c14;
+  --color-neutral-800: #1a1a26;
+}
+
+/* Custom scrollbar matching Frosted Glass Theme */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #050507;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ff5c00;
+}
+
+/* Glassmorphism Styles */
+.glass-card {
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-card:hover {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.glass-card-featured {
+  background: rgba(255, 92, 0, 0.04);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 92, 0, 0.25);
+}
+
+.glass-card-featured:hover {
+  background: rgba(255, 92, 0, 0.07);
+  border-color: rgba(255, 92, 0, 0.4);
+}
+
+/* Glittering Frosted Accent text gradient */
+.gold-text-gradient {
+  background: linear-gradient(135deg, #ffffff 0%, #ff5c00 45%, #7c3aed 75%, #ff5c00 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-size: 200% auto;
+  animation: shine 8s linear infinite;
+}
+
+.gold-bg-gradient {
+  background: linear-gradient(135deg, #ff5c00 0%, #7c3aed 100%);
+}
+
+.gold-border-gradient {
+  border-image: linear-gradient(135deg, #ff5c00, #7c3aed, rgba(255, 255, 255, 0.1)) 1;
+}
+
+/* Animated mesh background */
+.mesh-bg-overlay {
+  background: 
+    radial-gradient(circle at 80% 20%, rgba(124, 58, 237, 0.1) 0%, transparent 50%), 
+    radial-gradient(circle at 10% 80%, rgba(255, 92, 0, 0.08) 0%, transparent 50%);
+}
+
+@keyframes shine {
+  to {
+    background-position: 200% center;
+  }
+}

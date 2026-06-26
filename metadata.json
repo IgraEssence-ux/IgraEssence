@@ -1,0 +1,6 @@
+{
+  "name": "IGRA ESSENCE",
+  "description": "Agência de Marketing Áudio e Visual - Transformamos talentos em marcas de sucesso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
